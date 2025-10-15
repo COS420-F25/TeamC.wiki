@@ -6,4 +6,4 @@ Fri 7pm-8pm- 15 min sprint review<br>
 1. Primary: Discord, Secondary: Zoom
 2. Check discord daily, check once every hour during hard work hours
 3. @everyone allowed as often as needed, but not between midnight and 8 am
-4. If you have a answer, answer.
+4. If you have an answer, answer.
